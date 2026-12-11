@@ -36,7 +36,7 @@
   I'm a **Software Engineer** from Bangladesh with a passion for building **scalable, high-performance web applications**. I enjoy crafting elegant, efficient solutions that
   deliver real value — from concept to deployment.
 
-  - 🔭 Currently working at **[Startise](https://startise.com/)**, building modern full-stack apps with **Laravel** and **Vue.js**
+  - 🔭 Currently working at **[OnBordly](https://onbordly.xyz/)**, building modern full-stack apps with **Laravel** and **Vue.js**
   - 🚀 Founder of **[OnBordly](https://onbordly.xyz/)** — a smarter way to onboard
   - 🟢 Open-source contributor to **[Laravel Framework](https://github.com/laravel/framework)** and **[Laravel AI](https://github.com/laravel/ai)**
   - 💬 Ask me about **Laravel, Vue 3, Inertia.js, server provisioning, or system design**
